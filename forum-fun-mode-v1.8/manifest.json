@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Forum Fun Mode",
+  "version": "1.8.0",
+  "description": "Playful, customizable effects for Minerva Forum.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.bigdatacloud.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://forum.minerva.edu/*"
+      ],
+      "js": [
+        "fun.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
