@@ -1,0 +1,4 @@
+/* Forum's assignment-extension count rows */
+.course-stats-view div:has(> .js-extensions):has(> span) {
+  display: none !important;
+}

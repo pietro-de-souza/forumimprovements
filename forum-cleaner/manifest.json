@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Forum Cleaner",
+  "version": "1.0.0",
+  "description": "Hide the obsolete assignment extension counters in Minerva Forum.",
+  "content_scripts": [{
+    "matches": ["https://forum.minerva.edu/*"],
+    "css": ["hide.css"],
+    "js": ["hide.js"],
+    "run_at": "document_start"
+  }]
+}
